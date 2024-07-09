@@ -1,11 +1,11 @@
 ## # 1. 선언적 렌더링
 Vue.js의 핵심은 간단한 템플릿 구문을 사용하여 데이터를 선언적으로 DOM에 렌더링 할 수 있다는 것!
 
-### 1.1. 텍스트 보간법(Interpolation) 
+### **1) 텍스트 보간법(Interpolation)** 
 
 - 이중 중괄호 `{{ }}`, 일반 텍스트로 인식함 
 
-### 1.2. v-html 
+### **2) v-html** 
  
 - 엘리먼트의 innerHTML 출력함
 - Vue 템플릿 문법을 처리하지 않고 일반 HTML로 삽입됨
@@ -39,7 +39,7 @@ export default {
 
 ⇒ `v-html property` 를 이용하면 정상적으로 html 형식으로 출력 됨.
 
-### 1.3. v-bind (Class, Style 바인딩)
+### **3) v-bind (Class, Style 바인딩)**
 - 동적으로 하나 이상의 컴포넌트 속성 또는 표현식을 바인딩
 - class 또는 style 속성을 바인딩하는 데 사용되는 경우, v-bind는 배열 또는 객체와 같이 값을 추가할 수 있는 타입을 지원함
 - Class 바인딩
