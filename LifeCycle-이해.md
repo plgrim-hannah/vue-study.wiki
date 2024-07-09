@@ -1,4 +1,4 @@
-# 1. 라이프 사이클 흐름
+## # 1. 라이프 사이클 흐름
 <img src="https://github.com/plgrim-hannah/vue-study/assets/148420939/5a3e8cad-eade-449f-bf68-e7d861ae885d" width="70%" height="70%"></img>
 
 - `Created` : data, method 활성화
@@ -11,7 +11,7 @@
 ***
 
 
-# 2. 라이프 사이클 순서도
+## # 2. 라이프 사이클 순서도
 <img src="https://github.com/plgrim-hannah/vue-study/assets/148420939/fb00facc-0ce6-46a8-bea2-28de613c79e7" width="60%" height="50%"></img>
 
 
