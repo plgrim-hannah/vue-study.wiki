@@ -202,7 +202,7 @@ export default {
     - 첫 번째 인자 : 부모 컴포넌트에서 사용될 이벤트 이름
     - 두 번째 인자 : 보낼 데이터 또는 이벤트   
 
-### **Props 예제**
+### ** ✏ Props 예제**
 
 **1) Options API**
 ```
@@ -347,7 +347,7 @@ const { sendProps1, sendProps2, sendProps3 } = toRefs(props);
 
 
 
-### Emits 예제
+### ✏ Emits 예제
 
 **1) Composition API**
 - `defineEmits(["전달할 이벤트 이름"])` 형식으로 사용
