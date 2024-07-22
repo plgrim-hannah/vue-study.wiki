@@ -1,4 +1,5 @@
 ## # 1.`Vue.js` 정의와 구조 파악
+![image](https://github.com/user-attachments/assets/72ab2085-c947-4191-8467-b16a379fd9b5)
 
 
    ###  **1) 사용 이유**
